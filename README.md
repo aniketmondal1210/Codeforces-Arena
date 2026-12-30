@@ -3,7 +3,7 @@
 
 ## What's inside
 
-- One folder per problem at the repository root, named with the problem code and name — for example `158A-NextRound`, `4A-Watermelon`, `71A-WayTooLongWords`, `231A-Team`, and `118A-StringTask`
+- One folder per problem at the repository root, named with the problem code and name — for example `158A. Next Round`, `4A. Watermelon`, `71A. Way Too Long Words`, and `231A. Team`
 - `README.md` — this file
 - `LICENSE` — the licence for this repository
 
